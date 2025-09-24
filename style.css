@@ -1,0 +1,133 @@
+body{
+    background-color: paleturquoise;
+
+}
+
+
+
+
+
+.dominic{
+    background-color: aqua;
+    height: 10cm;
+    width: 24cm;
+   position: relative; 
+}
+.dom{
+    height: 5cm;
+    width: 5cm;
+    margin: auto;
+    background-color: black;
+    border-radius: 50%;
+
+
+} 
+.img> img{
+    height: 24em;
+    width: 24em;
+    margin-left: 10em;
+    border-radius: 50%;
+}
+button{
+    background-color: rgb(102, 133, 179);
+    padding: 1%;
+    margin-left: 10em;
+}
+.divine{
+    height: 5em;
+    width: 7em;
+    background-color: brown;
+
+}
+.divvb{
+    height: 2em;
+    width: 3em;
+    background-color: blue;
+    margin: auto;
+    border-radius: 50%;
+}
+.dav{
+    height: 3em;
+    width: 90em;
+    background-color: forestgreen;
+    border-radius: 6%;
+    position: fixed;
+
+}
+.par{
+    width: 50em;
+    display: grid;
+    height: 20em;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    gap: 2em;
+
+}
+
+.box1{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}
+.box1{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box2{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box3{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box4{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box5{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box6{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box7{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box8{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box9{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}.box10{
+    width: 10em;
+    height: 5em;
+    background-color: gold;
+    gap: 2em;
+}
+@media(max-width: 700px){
+    .hero{
+    display: grid ;
+    justify-content: center;
+    height: 100%;
+    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 6em;
+}
+
+}
